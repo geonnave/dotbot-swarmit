@@ -13,10 +13,7 @@ target_link_libraries(spin PRIVATE
     ${CMSE_IMPLIB}
 )
 
-target_include_directories(spin PRIVATE
-    ${NRFX_MDK_INCLUDE}
-    ${CMSIS_CORE_INCLUDE}
-)
+# Nordic MDK + ARM CMSIS-Core headers come transitively via dotbot_libs.
 
 target_compile_definitions(spin PRIVATE
     NRF5340_XXAA

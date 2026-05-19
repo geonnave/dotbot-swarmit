@@ -16,8 +16,7 @@ target_link_libraries(rgbled PRIVATE
 )
 
 target_include_directories(rgbled PRIVATE
-    ${NRFX_MDK_INCLUDE}
-    ${CMSIS_CORE_INCLUDE}
+    # Nordic MDK + ARM CMSIS-Core headers come transitively via dotbot_libs.
     ${DOTBOT_LIBS}/drv/rgbled_pwm    # rgbled_pwm.h is under its own dir
 )
 

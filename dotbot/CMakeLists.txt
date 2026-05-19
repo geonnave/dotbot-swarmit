@@ -21,8 +21,7 @@ target_link_libraries(swarmit_dotbot PRIVATE
 )
 
 target_include_directories(swarmit_dotbot PRIVATE
-    ${NRFX_MDK_INCLUDE}
-    ${CMSIS_CORE_INCLUDE}
+    # Nordic MDK + ARM CMSIS-Core headers come transitively via dotbot_libs.
     ${DOTBOT_LIBS}/drv/control_loop
     ${DOTBOT_LIBS}/drv/protocol
     ${DOTBOT_LIBS}/drv/rgbled_pwm
